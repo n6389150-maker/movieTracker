@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "admin": "Admin",
+    "favorites": "Favorites",
+    "cart": "Cart",
+    "orders": "My Orders",
+    "account": "Account",
+    "signup": "SIGN UP",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "sidebar": {
+    "menu": "Menu",
+    "language": "LANGUAGE",
+    "search": "Search",
+    "profile": "Profile",
+    "navigation": "Navigation",
+    "account": "Account",
+    "signInSettings": "Sign in to manage settings"
+  },
+  "search": {
+    "placeholder": "Search movies...",
+    "button": "SEARCH",
+    "insights": "Search insights"
+  },
+  "movie": {
+    "addToCart": "Add To Cart",
+    "inCart": "In Cart",
+    "buyNow": "Buy Now",
+    "addFavorite": "Add to favorites",
+    "removeFavorite": "Remove from favorites"
+  },
+  "home": {
+    "trending": "Trending Now",
+    "subtitle": "Browse the latest trending movies from TMDB.",
+    "loading": "Loading movies...",
+    "error": "Unable to load trending movies."
+  },
+  "admin": {
+    "exclusive": "Exclusive Admin",
+    "controlCenter": "Control center",
+    "dashboard": "Admin Dashboard",
+    "subtitle": "Monitor inventory, orders and revenue.",
+    "loading": "Loading dashboard...",
+    "overview": "Overview",
+    "products": "Products",
+    "orders": "Orders",
+    "analytics": "Analytics",
+    "totalOrders": "Total Orders",
+    "revenue": "Revenue",
+    "newCustomers": "New Customers",
+    "activeSales": "Active Sales",
+    "adminUser": "Admin User",
+    "totalRevenue": "Total Revenue",
+    "revenueDescription": "Daily revenue overview for the current week",
+    "salesByCategory": "Sales by Category",
+    "categoryDescription": "Category contribution to current sales volume",
+    "orderVolume": "Order Volume",
+    "orderVolumeDescription": "Monthly order performance to spot momentum shifts",
+    "manageMovies": "Manage movie inventory from the API feed.",
+    "movies": "movies",
+    "movie": "Movie",
+    "rating": "Rating",
+    "votes": "Votes",
+    "price": "Price",
+    "actions": "Actions",
+    "editMovie": "Edit movie",
+    "deleteMovie": "Delete movie",
+    "day": "Day"
+  }
+}

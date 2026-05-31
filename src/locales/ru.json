@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "home": "Главная",
+    "about": "О нас",
+    "contact": "Контакты",
+    "admin": "Админ",
+    "favorites": "Избранное",
+    "cart": "Корзина",
+    "orders": "Мои заказы",
+    "account": "Аккаунт",
+    "signup": "РЕГИСТРАЦИЯ",
+    "login": "Войти",
+    "register": "Регистрация",
+    "logout": "Выйти"
+  },
+  "sidebar": {
+    "menu": "Меню",
+    "language": "ЯЗЫК",
+    "search": "Поиск",
+    "profile": "Профиль",
+    "navigation": "Навигация",
+    "account": "Аккаунт",
+    "signInSettings": "Войдите, чтобы управлять настройками"
+  },
+  "search": {
+    "placeholder": "Искать фильмы...",
+    "button": "ПОИСК",
+    "insights": "Искать аналитику"
+  },
+  "movie": {
+    "addToCart": "В корзину",
+    "inCart": "В корзине",
+    "buyNow": "Купить",
+    "addFavorite": "Добавить в избранное",
+    "removeFavorite": "Убрать из избранного"
+  },
+  "home": {
+    "trending": "Сейчас в тренде",
+    "subtitle": "Смотрите популярные фильмы из TMDB.",
+    "loading": "Загрузка фильмов...",
+    "error": "Не удалось загрузить популярные фильмы."
+  },
+  "admin": {
+    "exclusive": "Exclusive Admin",
+    "controlCenter": "Центр управления",
+    "dashboard": "Панель администратора",
+    "subtitle": "Контролируйте каталог, заказы и выручку.",
+    "loading": "Загрузка панели...",
+    "overview": "Обзор",
+    "products": "Товары",
+    "orders": "Заказы",
+    "analytics": "Аналитика",
+    "totalOrders": "Всего заказов",
+    "revenue": "Выручка",
+    "newCustomers": "Новые клиенты",
+    "activeSales": "Активные продажи",
+    "adminUser": "Администратор",
+    "totalRevenue": "Общая выручка",
+    "revenueDescription": "Ежедневная выручка за текущую неделю",
+    "salesByCategory": "Продажи по категориям",
+    "categoryDescription": "Вклад категорий в текущий объем продаж",
+    "orderVolume": "Объем заказов",
+    "orderVolumeDescription": "Месячная динамика заказов",
+    "manageMovies": "Управление фильмами из API.",
+    "movies": "фильмов",
+    "movie": "Фильм",
+    "rating": "Рейтинг",
+    "votes": "Голоса",
+    "price": "Цена",
+    "actions": "Действия",
+    "editMovie": "Редактировать фильм",
+    "deleteMovie": "Удалить фильм",
+    "day": "День"
+  }
+}

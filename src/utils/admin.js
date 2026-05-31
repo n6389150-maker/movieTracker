@@ -1,0 +1,8 @@
+const ADMIN_UID_FROM_ENV = import.meta.env.VITE_ADMIN_UID
+const ADMIN_UID_FALLBACK = 'YOUR_FIREBASE_UID_HERE'
+
+const ADMIN_UIDS = []
+if (ADMIN_UID_FROM_ENV) ADMIN_UIDS.push(ADMIN_UID_FROM_ENV)
+if (ADMIN_UID_FALLBACK !== 'YOUR_FIREBASE_UID_HERE') ADMIN_UIDS.push(ADMIN_UID_FALLBACK)
+
+export const isAdmin = (uid) => uid && ADMIN_UIDS.includes(uid)
